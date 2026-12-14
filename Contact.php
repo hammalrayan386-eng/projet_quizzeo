@@ -11,9 +11,9 @@
 <body>
     <nav>
          <ul>
-             <li><a href="Accueil.html">Accueil</a></li>
+             <li><a href="Accueil.php">Accueil</a></li>
              <li><a href="">About</a></li>
-             <li><a href="contact.html">Contact</a></li>
+             <li><a href="contact.php">Contact</a></li>
              <li><a href="">Quiz</a></li>
          </ul>
     </nav>
