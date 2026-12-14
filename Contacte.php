@@ -14,7 +14,7 @@
              <li><a href="Accueil.html">Accueil</a></li>
              <li><a href="">About</a></li>
              <li><a href="contact.html">Contact</a></li>
-             <li><a href="">Projet</a></li>
+             <li><a href="">Quiz</a></li>
          </ul>
     </nav>
 <main>
