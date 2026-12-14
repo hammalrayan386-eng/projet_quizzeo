@@ -10,7 +10,7 @@
  <body>
     <nav>
         <ul>
-             <li><a href="Accueil.html">accueil</a></li>
+             <li><a href="Accueil.html">Accueil</a></li>
              <li><a href="">About</a></li>
              <li><a href="Contact.html">Contact</a></li>
              <li><a href="">Quiz</a></li>
