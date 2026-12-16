@@ -14,7 +14,7 @@
              <li><a href="Accueil.php">Accueil</a></li>
              <li><a href="">About</a></li>
              <li><a href="contact.php">Contact</a></li>
-             <li><a href="">Quiz</a></li>
+             <li><a href="public/login.php">Login</a></li>
          </ul>
     </nav>
 <main>
