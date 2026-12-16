@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <link rel="stylesheet" href="style/style.css">
-    <script src="style/menu.js" defer></script>
+    <link rel="stylesheet" href="public/css/style.css">
+    <script src="public/js/menu.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>contact</title>
