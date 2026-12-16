@@ -23,7 +23,7 @@
     <ul>
         <li>Email : <a href="mailto:mortada.mazen00@gmail.com">mortada.mazen00@gmail.com</a></li>
         <li>Email : <a href="mailto:hammalrayan386@gmail.com">hammalrayan386@gmail.com</a></li>
-        <li>Email : <a href="mailto:mortada.mazen00@gmail.com">fatimetounah00@gmail.com</a></li>
+        <li>Email : <a href="mailto:mortada.mazen00@gmail.com">fatimetounah99gmail.com</a></li>
         <li>Email : <a href="mailto:mortada.mazen00@gmail.com">spdr.wunder@proton.me</a></li>
 
     </ul>
