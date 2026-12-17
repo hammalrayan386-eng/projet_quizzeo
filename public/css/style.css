@@ -23,14 +23,14 @@ body {
 
 }
 
-.site-header {
+.session-bar {
     background-color: #2b2640;
     color: #ffffff;
     padding: 16px 0;
 
 }
 
-.header-inner {
+.session-bar {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -133,3 +133,15 @@ body {
     border-radius: 6px;
 
 } 
+.cataloge-actions {
+    margin: 16px 0;
+
+}
+.quiz-card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+
+}
